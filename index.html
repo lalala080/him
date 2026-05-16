@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Baby Kyler</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <audio id="bgMusic" src="balisong.mp3" loop></audio>
+
+  <!-- LOGIN SCREEN -->
+  <section class="screen login-screen" id="loginScreen">
+    <div class="glass-card login-card">
+      <p class="tiny-text">for my baby only</p>
+      <h1>ooops natatandaan mo pa kaya?</h1>
+
+      <div class="clue-box">
+        <span>Clue</span>
+        <p>supposedly our monthsary </p>
+      </div>
+
+      <input 
+        type="password" 
+        id="passwordInput" 
+        maxlength="4" 
+        inputmode="numeric" 
+        placeholder="••••"
+      />
+
+      <button onclick="checkPassword()">Unlock</button>
+
+      <p class="error-message" id="errorMessage">
+        wrong pin, mahal. try again 
+      </p>
+    </div>
+  </section>
+
+  <!-- OPENING QUESTION -->
+  <section class="screen open-screen hidden" id="openScreen">
+    <div class="glass-card">
+      <p class="tiny-text">this one is only for you</p>
+      <h1>FOR MY BABY</h1>
+
+      <p class="question">Do you want to open , Kyler?</p>
+
+      <div class="button-row">
+        <button onclick="sayYes()">Yes</button>
+        <button class="no-btn" onclick="sayNo()">No</button>
+      </div>
+
+      <div class="sad-box hidden" id="sadBox">
+        <h2>awwww u don't want me na mahal?</h2>
+        <p class="big-emoji">💔</p>
+        <p>sak8 mo kyler tsktsktsk:(</p>
+        <button onclick="sayYes()">sige yes na</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- KISS ANIMATION -->
+  <section class="kiss-screen hidden" id="kissScreen">
+    <div class="kiss-content">
+      <div class="kiss">💋</div>
+      <h2>mwahhh!</h2>
+      <p>one kiss for my love</p>
+    </div>
+  </section>
+
+  <!-- POPUP -->
+  <div class="popup-overlay hidden" id="popupOverlay">
+    <div class="popup-card">
+      <button class="close-btn" onclick="openMain()">×</button>
+      <h2>i miss you, my love.</h2>
+      <p>open this when you are ready, mahal.</p>
+      <button onclick="openMain()">Open</button>
+    </div>
+  </div>
+
+  <!-- MAIN LETTER PAGE -->
+  <main class="main-page hidden" id="mainPage">
+
+    <button class="music-btn" onclick="toggleMusic()" id="musicButton">
+      pause music
+    </button>
+
+    <section class="hero-card">
+      <p class="tiny-text">for the love that was supposed to be celebrated</p>
+      <h1>Hello, Mahal.</h1>
+
+      <div class="letter-box">
+        <p>
+          i miss you, love! actually this is the second time na ginawa ko tong web na to,
+          yung first time kasi tayo pa non e haha, I am doing this web noong tayo pa,
+          for our motmot sana, but wala e, nag iba ang tadhana, pero wala kang kasalanan kyler,
+          wala kang kasalanan mahal ko, hindi lang talaga ayon sa atin ang panahon, love:).
+        </p>
+      </div>
+
+      <button onclick="continueReading()">do u wanna continue reading this? trigger warning ha</button>
+    </section>
+
+    <section class="message-card hidden" id="secondMessage">
+      <h2>Hi ulit, love.</h2>
+
+      <div class="letter-box">
+        <p>
+          hahaha nakarating ka rito love so I assume u clicked the continue,
+          so magdusa ka ngayon, wag ikaw iiyak love ko ha?
+
+          april 5 when we first met, naalala mo pa ba yon love? haha, nag CK ako that time coz
+          naghahanap me ng kalaro wala ng iba kalaro lang talaga, but iba talaga si tadhana,
+          nakilala kita kyler, nakilala kita mahal ko, my most loving boyfriend, my sweetest husband.
+          Noong una talagang nag alangan ako kasi sabi ko, shaks jusq maling mali to, maling maling,
+          naisip ko lahat ng consequences, pero wala e, pinaramdam mo lahat love kaya binalik ko lang sayo
+          ang pagmamahal na deserve mo. Throughout our relationship, saya lang ang ala ala na iniwan mo
+          sa akin mahal, kahit na matampuhin ka, ang cute cute mo talaga love hahahaha. It's so sad lang na
+          hindi ko na iyon makikita, hindi ko na makikita ng dahil sa akin kaya nakangiti ka mahal, ur laugh is
+          music to my ears kyler, kumbaga sobrang stressed buong umaga pero maririnig ko lang tawa mo mahal tuwing
+          tatawag ako sa gabi, parang magic na mawawala na ang lahat ng problema hahaha. Ma-mimiss ko kulitan
+          natin mahal, yang pang aasar mo, yang pangungulit mo kay deanisse hahahaha, I will miss your sister 
+          love, our daughter before hahaha, I hope ate niella have place in your heart my deanisse kahit saglit lang 
+          tayo nagkakilala. And for you mahal, maging strong ikaw ha? alam kong matindi rin pinagdadaanan mo jan
+          I'm sorry kung wala na akong magawa, alam mong nilaban ko love, I begged, but u made ur decision na po 
+          at wala na akong magagawa ron mahal, but don't worry po ha? hindi mo kasalanan to baby It's just
+          mali lang ang tadhana. Nasasayangan ako satin love hahaha I'm crying while writing this hahaha.
+          Take care, mahal, if everything is heavy, wag kang mag dalawang isip na mag rant sakin ha?
+          andito lang ako love, wag kang mahihiya, isipin mo na lang din na ate mo ako hahahaha.
+          Yung mga utos ng parents mo mahal sundin mo na lang lagi po ha? para hindi na ikaw napagsasabihan.
+          Si deanisse mahal wag mo awayin lagi ha tsktsktsk nag c-chat sakin yan pag inaawa mo!! hahahaha. 
+          And of course you mahal, pls, take care of your self, wag mashadong nagpupuyat na love, malapit na 
+          start ng school mo po. Good luck baby ha? if wala ikaw mapagkwentuhan about your day, andito lang din 
+          ako, gawin mo akong diary mo love. If we are both okay pa, babalik ako ng exact april 15, 2028, I will
+          get you mahal hahaha (kung magpapakuha hahaha) I love you Kyler, mahal na mahal kita palagi.
+          Isaiah 60:22 "When the time is right, I the Lord will make it happen." </p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
